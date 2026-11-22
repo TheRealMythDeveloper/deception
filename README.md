@@ -44,6 +44,9 @@
 DeSception is hosted on Render.
 https://deception-f9nv.onrender.com
 
+It is also hosted on my Alt account on vercel
+https://deception-two.vercel.app/
+
 ## Developer
 
 Created by **Mythos Studios**.
