@@ -52,7 +52,8 @@ https://deception-two.vercel.app/
 Created by **Mythos Studios**.
 
 **AI WAS USED IN THIS PROJECT!!**
-It was mainly used for multiplayer debuggung on the render side of things, as well as code cleanup. 
+It was mainly used for multiplayer debuggung (lots) on the render side of things, as well as code cleanup. 
 AI is a great tool to help people fix hard to spot issues in code quickly.
+CSS
 
 Just use it CAREFULLY!
